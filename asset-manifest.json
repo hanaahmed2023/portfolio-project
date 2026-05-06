@@ -1,0 +1,28 @@
+{
+  "files": {
+    "main.css": "/portfolio-project/static/css/main.c9571a1e.css",
+    "main.js": "/portfolio-project/static/js/main.13765d97.js",
+    "static/js/488.38f42782.chunk.js": "/portfolio-project/static/js/488.38f42782.chunk.js",
+    "static/media/header-img.svg": "/portfolio-project/static/media/header-img.84bf93eb20488a753440bf83d27db7bb.svg",
+    "static/media/revicons.eot": "/portfolio-project/static/media/revicons.a77de540a38981833f9e.eot",
+    "static/media/revicons.ttf": "/portfolio-project/static/media/revicons.57fd05d4ae650374c8de.ttf",
+    "static/media/revicons.woff": "/portfolio-project/static/media/revicons.e8746a624ed098489406.woff",
+    "static/media/nav-icon3.svg": "/portfolio-project/static/media/nav-icon3.15ee96e3062b37556b223dcb71807882.svg",
+    "static/media/CV.pdf": "/portfolio-project/static/media/CV.5ced6f6385143a193f19.pdf",
+    "static/media/meter2.svg": "/portfolio-project/static/media/meter2.1b8f416eccd1ee162218b8528a1c5cdc.svg",
+    "static/media/meter1.svg": "/portfolio-project/static/media/meter1.c4085ff859afbd8488e9da47d4953850.svg",
+    "static/media/meter3.svg": "/portfolio-project/static/media/meter3.2201f7e4df22bc4b08180210474f28cc.svg",
+    "static/media/logo.svg": "/portfolio-project/static/media/logo.eaf3c0bc058e0ed6471ba20dc0af6da2.svg",
+    "static/media/nav-icon2.svg": "/portfolio-project/static/media/nav-icon2.3f4803d12fb1039c9547fc5fb7257123.svg",
+    "static/media/nav-icon1.svg": "/portfolio-project/static/media/nav-icon1.606d1e84a845fd1d250395e4c2d891c1.svg",
+    "index.html": "/portfolio-project/index.html",
+    "static/media/down-arrow.svg": "/portfolio-project/static/media/down-arrow.7066d8d067a4e2dd04c48fbccaa82153.svg",
+    "main.c9571a1e.css.map": "/portfolio-project/static/css/main.c9571a1e.css.map",
+    "main.13765d97.js.map": "/portfolio-project/static/js/main.13765d97.js.map",
+    "488.38f42782.chunk.js.map": "/portfolio-project/static/js/488.38f42782.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.c9571a1e.css",
+    "static/js/main.13765d97.js"
+  ]
+}
